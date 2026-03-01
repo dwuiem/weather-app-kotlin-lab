@@ -1,0 +1,26 @@
+﻿<resources>
+    <string name="app_name">Погода Gismeteo</string>
+
+    <string name="screen_title">Погода по городам</string>
+    <string name="screen_subtitle">Выберите город и период прогноза, затем нажмите «Запустить».</string>
+
+    <string name="city_label">Город</string>
+    <string name="city_selected">Выбранный город: %1$s</string>
+
+    <string name="period_label">Период прогноза</string>
+    <string name="period_today">Сегодня</string>
+    <string name="period_tomorrow">Завтра</string>
+    <string name="period_three_days">На 3 дня</string>
+    <string name="period_ten_days">На 10 дней</string>
+
+    <string name="city_moscow">Москва</string>
+    <string name="city_spb">Санкт Питербург</string>
+    <string name="city_kazan">Казань</string>
+    <string name="city_nizhny_novgorod">Нижний Новгород</string>
+    <string name="city_ekaterinburg">Екатеринбург</string>
+    <string name="city_sochi">Сочи</string>
+
+    <string name="launch_button">Запустить</string>
+    <string name="browser_chooser_title">Открыть сайт через</string>
+    <string name="no_browser_error">На устройстве не найден браузер для открытия сайта.</string>
+</resources>
